@@ -1,0 +1,27 @@
+plugins/mcp/skills/safe-transactions/SKILL.md
+  s_31240221424a77::t_f087111a8a8035 1-21
+plugins/mcp/AGENTS.md
+  s_31240221424a77::t_f087111a8a8035 1-20
+plugins/mcp/skills/position-health/SKILL.md
+  s_31240221424a77::t_f087111a8a8035 1-22
+plugins/mcp/skills/yield-analysis/SKILL.md
+  s_31240221424a77::t_f087111a8a8035 1-20
+README.md
+  s_31240221424a77::t_2042e609757a05 31-56
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.24",
+  "base_commit_sha": "6f940dc49f8e2088348b9a4813e31d5f46972967",
+  "prompts": {},
+  "sessions": {
+    "s_31240221424a77": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "2e97f326-59d9-4b69-b887-80984f37c604",
+        "model": "claude-fable-5"
+      },
+      "human_author": "Andreas <andreas@AMWM-HG14FXHTXN.local>"
+    }
+  }
+}
