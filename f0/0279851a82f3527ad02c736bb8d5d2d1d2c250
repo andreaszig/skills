@@ -1,0 +1,19 @@
+plugins/mcp/skills/token-swaps/SKILL.md
+  s_0ffea053397a04::t_85748c7b12d216 13,21-25
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.24",
+  "base_commit_sha": "f00279851a82f3527ad02c736bb8d5d2d1d2c250",
+  "prompts": {},
+  "sessions": {
+    "s_0ffea053397a04": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "2dc987c4-b2c1-4b24-aa59-45531dc38dab",
+        "model": "claude-fable-5"
+      },
+      "human_author": "Andreas <andreas@aave.com>"
+    }
+  }
+}
