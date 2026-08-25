@@ -1,0 +1,23 @@
+plugins/mcp/skills/collateral-toggle/SKILL.md
+  s_0ffea053397a04::t_0a760b73241569 1-27
+plugins/mcp/skills/deleverage/SKILL.md
+  s_0ffea053397a04::t_d4c3d7aecdd543 1-28
+plugins/mcp/skills/tx-confirmation/SKILL.md
+  s_0ffea053397a04::t_a7eda1f8037417 1-28
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.24",
+  "base_commit_sha": "82107a32b1bd81bb7818bb5d99dd5415ef5a83ce",
+  "prompts": {},
+  "sessions": {
+    "s_0ffea053397a04": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "2dc987c4-b2c1-4b24-aa59-45531dc38dab",
+        "model": "claude-fable-5"
+      },
+      "human_author": "Andreas <andreas@aave.com>"
+    }
+  }
+}
