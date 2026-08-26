@@ -1,0 +1,19 @@
+README.md
+  s_874dd486704773::t_d96f598e694faa 33-35,37-38,41-44
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.24",
+  "base_commit_sha": "8a42d43d17b2bd817d1941ca094b1f0c61aab92b",
+  "prompts": {},
+  "sessions": {
+    "s_874dd486704773": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "93dd7b83-6eef-46d0-b79d-08e7763aae11",
+        "model": "claude-fable-5"
+      },
+      "human_author": "Andreas <andreas@aave.com>"
+    }
+  }
+}
