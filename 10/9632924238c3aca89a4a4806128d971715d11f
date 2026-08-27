@@ -1,0 +1,22 @@
+README.md
+  s_bfc7a0d713b5d8::t_a2076dc8e7d7be 33-41
+  s_bfc7a0d713b5d8::t_94a29aba363687 42-44
+plugins/mcp/AGENTS.md
+  s_bfc7a0d713b5d8::t_a2076dc8e7d7be 8-9,20
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.0",
+  "base_commit_sha": "109632924238c3aca89a4a4806128d971715d11f",
+  "prompts": {},
+  "sessions": {
+    "s_bfc7a0d713b5d8": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "e964e0f9-1d59-4fa5-9e8f-628fa20bda15",
+        "model": "claude-fable-5"
+      },
+      "human_author": "Andreas <andreas@aave.com>"
+    }
+  }
+}
